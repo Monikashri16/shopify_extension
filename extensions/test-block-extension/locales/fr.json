@@ -1,0 +1,4 @@
+{
+  "name": "Test_Block_Extension",
+  "welcome": "Bienvenue dans l'extension {{target}}!"
+}

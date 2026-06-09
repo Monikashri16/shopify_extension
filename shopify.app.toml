@@ -1,0 +1,22 @@
+# Learn more about configuring your app at https://shopify.dev/docs/apps/tools/cli/configuration
+
+client_id = "222be88a65da9f95ea3e6555016e7612"
+name = "test_UI"
+# application_url = "https://shopify.dev/apps/default-app-home"
+application_url = "https://admin.shopify.com/store/ui-extension-test-2/apps/222be88a65da9f95ea3e6555016e7612?dev-console=show"
+embedded = true
+
+[build]
+automatically_update_urls_on_dev = true
+
+[webhooks]
+api_version = "2026-04"
+
+[access_scopes]
+# Learn more at https://shopify.dev/docs/apps/tools/cli/configuration#access_scopes
+scopes = "read_customers,read_orders"
+
+[auth]
+# redirect_urls = [ "http://localhost:4001/api/v1/shopify/callback" ]
+redirect_urls =["https://dev-api.zuperapps.com/api/v1/shopify/callback"]
+# redirect_urls = ["https://admin.shopify.com/store/ui-extension-test-2/apps/222be88a65da9f95ea3e6555016e7612?dev-console=show/auth/callback",]
